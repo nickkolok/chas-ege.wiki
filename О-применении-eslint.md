@@ -37,6 +37,21 @@ grunt eslint
 * `More than 2 blank lines not allowed` - больше 2 пустых строк подряд.
 Лишние нужно удалить.
 
+* `Assignment can be replaced with operator assignment` - это призыв заменить нечто вроде `i=i+2` на `i+=2`.
+
+* `'+' should be placed at the end of the line` - это призыв заменить нечто вроде
+```js
+a='Много буков'
+    +b;
+```
+на
+```js
+a='Много буков'+
+    b;
+```
+
+* `Mixed spaces and tabs` - указывает на отступы пробелами.
+
 Бывают и другие сообщения, список будет пополняться по мере необходимости.
 
 # eslint и Semaphore
