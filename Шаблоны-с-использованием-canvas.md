@@ -16,3 +16,5 @@
 + [zdn/mat2014/B5/4.js](https://github.com/nickkolok/chas-ege/blob/devel/zdn/mat2014/B5/4.js) (рисование на "клетчатой бумаге", похож на предыдущий)
 
 + [zdn/mat2014/B5/7.js](https://github.com/nickkolok/chas-ege/blob/devel/zdn/mat2014/B5/7.js) (рисование на "клетчатой бумаге", **очень рекомендуется к изучению**)
+
++ [zdn/mat2014/B8/1.js](https://github.com/nickkolok/chas-ege/blob/devel/zdn/mat2014/B8/1.js) (рисование на "клетчатой бумаге", **очень рекомендуется к изучению**)
