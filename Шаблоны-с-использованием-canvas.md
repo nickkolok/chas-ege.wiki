@@ -3,5 +3,5 @@
 
 Примеры шаблонов с использованием `canvas`:
 
-+ https://github.com/nickkolok/chas-ege/blob/devel/zdn/mat2014/B10/11.js
++ [zdn/mat2014/B10/11.js](https://github.com/nickkolok/chas-ege/blob/devel/zdn/mat2014/B10/11.js)
 
