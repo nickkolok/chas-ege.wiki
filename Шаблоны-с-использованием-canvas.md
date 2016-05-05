@@ -38,8 +38,8 @@
 Пример: 
 ```
 chas2.task.modifiers.addCanvasIllustration({
-width: 480,
-height: 480,
-paint: paint,
+    width: 480,
+    height: 480,
+    paint: paint,
 });
 ```
