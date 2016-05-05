@@ -11,6 +11,14 @@
 
 + [zdn/mat2014/B3/6.js](https://github.com/nickkolok/chas-ege/blob/devel/zdn/mat2014/B3/6.js) (почти ничем не отличается от предыдущего)
 
++ [zdn/mat2014/B5/3.js](https://github.com/nickkolok/chas-ege/blob/devel/zdn/mat2014/B5/3.js) (рисование на "клетчатой бумаге")
+
++ [zdn/mat2014/B5/4.js](https://github.com/nickkolok/chas-ege/blob/devel/zdn/mat2014/B5/4.js) (рисование на "клетчатой бумаге", похож на предыдущий)
+
++ [zdn/mat2014/B5/7.js](https://github.com/nickkolok/chas-ege/blob/devel/zdn/mat2014/B5/7.js) (рисование на "клетчатой бумаге", **очень рекомендуется к изучению**)
+
++ [zdn/mat2014/B8/1.js](https://github.com/nickkolok/chas-ege/blob/devel/zdn/mat2014/B8/1.js) (рисование на "клетчатой бумаге", **очень рекомендуется к изучению**)
+
 Краткий смысл происходящего:
 
 1. Генерируются - с применением библиотек тренажёра либо ручками - вопрос создаваемой задачи, ответ на неё и все данные, необходимые для отрисовки.
@@ -26,12 +34,12 @@
 Единственное обязательное свойство объекта-параметра - `paint`, функция отрисовки.
 У нас она так и называется.
 Можно передать и размеры вставляемого `canvas` через свойства `width` и `height`.
- 
 
-+ [zdn/mat2014/B5/3.js](https://github.com/nickkolok/chas-ege/blob/devel/zdn/mat2014/B5/3.js) (рисование на "клетчатой бумаге")
-
-+ [zdn/mat2014/B5/4.js](https://github.com/nickkolok/chas-ege/blob/devel/zdn/mat2014/B5/4.js) (рисование на "клетчатой бумаге", похож на предыдущий)
-
-+ [zdn/mat2014/B5/7.js](https://github.com/nickkolok/chas-ege/blob/devel/zdn/mat2014/B5/7.js) (рисование на "клетчатой бумаге", **очень рекомендуется к изучению**)
-
-+ [zdn/mat2014/B8/1.js](https://github.com/nickkolok/chas-ege/blob/devel/zdn/mat2014/B8/1.js) (рисование на "клетчатой бумаге", **очень рекомендуется к изучению**)
+Пример: 
+```
+chas2.task.modifiers.addCanvasIllustration({
+width: 480,
+height: 480,
+paint: paint,
+});
+```
