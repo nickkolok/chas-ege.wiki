@@ -43,3 +43,8 @@ chas2.task.modifiers.addCanvasIllustration({
     paint: paint,
 });
 ```
+
+## Дополнительные материалы
+1. [Интерполяция: рисуем плавные графики с помощью кривых Безье](https://habrahabr.ru/post/247235/)
+
+2. [Какое-то хабраруководство](https://habrahabr.ru/post/119238/)
